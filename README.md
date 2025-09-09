@@ -46,10 +46,6 @@ Modify as much as you like, but ``${sequence}`` is required to make it work in V
 
 ```json
 {
-  "$schema": "x",
-  "permissions": {
-    x
-  },
   "hooks": {
     "Notification": [
       {
